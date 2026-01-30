@@ -1,11 +1,11 @@
-/** @type {import('next').NextConfig} */
-const nextConfig = {
-    output: 'export',
-    // FONTOS: Ha alkonyvtárba telepíted (pl bthamas.hu/pixi), ezt be kell állítani!
-    // basePath: '/pixi',
-    images: {
-        unoptimized: true,
-    },
-};
+import withPWAInit from "@ducanh2912/next-pwa";
 
-export default nextConfig;
+const withPWA = withPWAInit({
+    dest: "public",
+    disable: process.env.NODE_ENV === "development",
+});
+
+/** @type {import('next').NextConfig} */
+const nextConfig = {};
+
+export default withPWA(nextConfig);
