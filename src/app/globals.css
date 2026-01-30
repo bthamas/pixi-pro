@@ -1,0 +1,27 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Custom Scrollbar Styles */
+.no-scrollbar::-webkit-scrollbar {
+    display: none;
+}
+
+.no-scrollbar {
+    -ms-overflow-style: none;
+    scrollbar-width: none;
+}
+
+.glass-panel {
+    @apply backdrop-blur-3xl border;
+}
+
+.accent-gradient {
+    background: linear-gradient(135deg, #ec4899 0%, #8b5cf6 100%);
+}
+
+@layer base {
+  body {
+    @apply antialiased;
+  }
+}
