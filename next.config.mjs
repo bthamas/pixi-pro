@@ -6,6 +6,12 @@ const withPWA = withPWAInit({
 });
 
 /** @type {import('next').NextConfig} */
-const nextConfig = {};
+const nextConfig = {
+    output: 'export',
+    basePath: '/pixi',
+    images: {
+        unoptimized: true,
+    },
+};
 
 export default withPWA(nextConfig);

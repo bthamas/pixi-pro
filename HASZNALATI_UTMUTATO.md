@@ -60,5 +60,5 @@ Ez az alkalmazás egyik legkülönlegesebb funkciója.
 Ha több képet is behúzott az alsó filmszalagra, a felső menüsorban található ikonnal (kötegelt ikon) egyszerre konvertálhatja az összeset optimalizált WebP formátumra.
 
 ---
-*Készítette: [Az Ön Neve]*
+*Készítette: [Balogh Tamás]*
 *Dátum: 2026. január 30.*
